@@ -2,6 +2,3 @@ Welcome to the Emacs-for-Noobs wiki!
 
 * 说明
 鉴于目前的托管方式不方便浏览，我准备不久后把文章放在 Wiki 上来。
-
-* 友情链接
-[[https://ldbeth.github.io][LdBeth 的个人主页]]
